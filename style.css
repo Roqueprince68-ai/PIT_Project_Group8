@@ -1,0 +1,154 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+.welcome {
+    background-color: #dceaf5;
+    text-align: center;
+    padding: 80px 20px;
+    margin: 30px;
+    border: 2px solid #333;
+}
+
+.welcome h1 {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.welcome p {
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: block;
+    width: 180px;
+    margin: 15px auto;
+    padding: 12px;
+    background-color: #365f85;
+    color: white;
+    text-decoration: none;
+    border: 2px solid #333;
+}
+
+.btn:hover {
+    background-color: #243f59;
+}
+
+.project-section {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 40px;
+    margin: 30px;
+}
+
+.project-card {
+    background-color: white;
+    border: 2px solid #333;
+    padding: 50px 20px;
+    width: 40%;
+    min-height: 250px;
+    text-align: center;
+    text-decoration: none;
+    color: #333;
+}
+
+.project-card h1 {
+    margin-bottom: 30px;
+}
+
+.project-card:hover {
+    background-color: #dceaf5;
+}
+
+.project-display {
+    display: none;
+    background-color: #dceaf5;
+    margin: 30px;
+    padding: 60px 30px;
+    min-height: 450px;
+    text-align: center;
+    border: 2px solid #333;
+}
+
+.project-display:target {
+    display: block;
+}
+
+body:has(.project-display:target) .welcome,
+body:has(.project-display:target) #projects,
+body:has(.project-display:target) footer {
+    display: none;
+}
+
+.project-display h1 {
+    font-size: 40px;
+    margin: 40px 0;
+}
+
+.project-details {
+    background-color: white;
+    padding: 50px;
+    margin: 20px auto;
+    max-width: 800px;
+    border: 2px solid #333;
+}
+
+.project-details h2 {
+    margin-bottom: 25px;
+}
+
+.project-details p {
+    line-height: 1.8;
+}
+
+.back-btn {
+    display: inline-block;
+    background-color: #365f85;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border: 2px solid #333;
+}
+
+.back-btn:hover {
+    background-color: #243f59;
+}
+
+footer {
+    background-color: #243f59;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+footer p {
+    margin: 8px;
+}
+
+footer a {
+    color: white;
+}
+
+@media (max-width: 700px) {
+    .project-section {
+        flex-direction: column;
+    }
+
+    .project-card {
+        width: 100%;
+    }
+
+    .welcome h1 {
+        font-size: 26px;
+    }
+}
