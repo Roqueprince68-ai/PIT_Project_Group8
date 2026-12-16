@@ -226,4 +226,33 @@ footer p {
     margin-top: 20px;
     border-radius: 5px;
     }
+
+
+    .back-home {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    margin: 25px;
+    padding: 13px 24px;
+    background: linear-gradient(135deg, #a99aff, #6848c9);
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    border: 1px solid #c7baff;
+    border-radius: 30px;
+    box-shadow: 0 6px 20px #8067e655;
+    transition: .3s;
+    }
+
+    .back-home span {
+    font-size: 20px;
+    }
+
+    .back-home:hover {
+    transform: translateY(-5px);
+    background: linear-gradient(135deg, #c4b8ff, #8063e8);
+    box-shadow: 0 12px 25px #a18aff88;
+    }
+
 }
