@@ -1,0 +1,221 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Safe David Roy P. Olarte | IT 112 Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">SO<span>.</span></h2>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#profile">Profile</a></li>
+                <li><a href="#problem">Problem</a></li>
+                <li><a href="#source-code">Source Code</a></li>
+                <li><a href="#output">Output</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    
+    <section id="home" class="home">
+        <div class="home-content">
+
+            <p class="welcome">WELCOME TO MY PORTFOLIO</p>
+
+            <h1>Hi, I'm <span>Safe David Roy</span></h1>
+
+            <h2>BSIT Student | Future IT Professional</h2>
+
+            <p>
+                Welcome to my individual programming portfolio.
+                This website showcases my student profile,
+                assigned programming problem, C source code,
+                and actual program output for IT 112.
+            </p>
+
+            <a href="#profile" class="btn">Explore My Portfolio</a>
+
+        </div>
+    </section>
+
+    <section id="profile" class="section">
+
+        <h2 class="section-title">Student <span>Profile</span></h2>
+
+        <div class="profile-container">
+
+            
+        <img src="profile.jpg"
+            alt="My Profile Picture"
+            class="profile-picture">
+
+
+            <div class="profile-info">
+
+                <h3>Personal Information</h3>
+
+                <p><strong>Full Name:</strong>
+                    Safe David Roy P. Olarte</p>
+
+                <p><strong>Student ID:</strong>
+                    2026306764</p>
+
+                <p><strong>Section:</strong>
+                    BSIT 1B</p>
+
+                <p><strong>Course:</strong>
+                    Bachelor of Science in Information Technology</p>
+
+                <p><strong>Subject:</strong>
+                    IT 112 – Computer Programming 1</p>
+
+            </div>
+
+        </div>
+    </section>
+
+    
+    <section id="problem" class="section">
+
+        <h2 class="section-title">Assigned <span>Situation Problem</span></h2>
+
+        <div class="content-card">
+
+            <h3>Delivery Analysis Program</h3>
+
+            <p>
+                A company records the number of deliveries
+                completed by 10 riders. Create a program that
+                analyzes the deliveries and counts how many
+                riders completed 20 or more deliveries.
+            </p>
+
+        </div>
+
+    </section>
+
+   
+    <section id="source-code" class="section">
+
+        <h2 class="section-title">C Source <span>Code</span></h2>
+
+        <div class="code-container">
+
+            <div class="code-header">
+                <span>delivery_analysis.c</span>
+                <span>C Programming</span>
+            </div>
+
+            <pre><code>
+
+<pre><code>
+#include &lt;stdio.h&gt;
+int main() {
+
+    int deliveries[10];
+    int total = 0;
+    int highest, lowest;
+    int count = 0;
+    float average;
+
+    for (int i = 0; i &lt; 10; i++) {
+        printf("Enter deliveries of rider %d: ", i + 1);
+        scanf("%d", &amp;deliveries[i]);
+
+        total = total + deliveries[i];
+    }
+
+    average = total / 10.0;
+
+    highest = deliveries[0];
+    lowest = deliveries[0];
+
+    for (int i = 1; i &lt; 10; i++) {
+
+        if (deliveries[i] &gt; highest) {
+            highest = deliveries[i];
+        }
+
+        if (deliveries[i] &lt; lowest) {
+            lowest = deliveries[i];
+        }
+    }
+
+    for (int i = 0; i &lt; 10; i++) {
+
+        if (deliveries[i] &gt;= 20) {
+            count = count + 1;
+        }
+    }
+
+    printf("\n===== RIDER DELIVERY REPORT =====\n");
+
+    printf("\nDeliveries of 10 Riders:\n");
+
+    for (int i = 0; i &lt; 10; i++) {
+        printf("Rider %d: %d deliveries\n", i + 1, deliveries[i]);
+    }
+
+    printf("\nTotal Deliveries: %d\n", total);
+    printf("Average Deliveries: %.2f\n", average);
+    printf("Highest Deliveries: %d\n", highest);
+    printf("Lowest Deliveries: %d\n", lowest);
+    printf("Riders with 20 or more deliveries: %d\n", count);
+
+    return 0;
+}
+</code></pre>
+
+            </code></pre>
+
+        </div>
+
+    </section>
+
+    
+<section id="output" class="section">
+
+    <h2 class="section-title">Program <span>Output</span></h2>
+
+    <div class="content-card">
+
+        <h3>Actual Program Execution</h3>
+
+        <p>
+            This is the actual output of my Delivery Analysis
+            Program after running it.
+        </p>
+
+        
+        <img src="output.png"
+        alt="Actual Rider Delivery Report"
+        class="output-image">
+
+
+    </div>
+
+
+</section>
+
+    </section>
+
+    
+    <footer>
+        <h3>Safe David Roy P. Olarte</h3>
+
+        <p>IT 112 - Computer Programming 1 | BSIT 1B</p>
+
+        <p>2026 Personal Programming Portfolio</p>
+    </footer>
+
+</body>
+</html>
