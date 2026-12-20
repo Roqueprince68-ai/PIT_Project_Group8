@@ -1,0 +1,224 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prince Injie C. Roque | IT 112 Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">PR<span>.</span></h2>
+
+            <ul class="nav-links">
+                <li><a href="../index.html" class="back-home">← Back to Home</a></li>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#profile">Profile</a></li>
+                <li><a href="#problem">Problem</a></li>
+                <li><a href="#source-code">Source Code</a></li>
+                <li><a href="#output">Output</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="home">
+        <div class="home-content">
+
+            <p class="welcome">WELCOME TO MY PORTFOLIO</p>
+
+            <h1>Hi, I'm <span>Prince</span></h1>
+
+            <h2>BSIT Student | Future IT Professional</h2>
+
+            <p>
+                Welcome to my individual programming portfolio.
+                This website showcases my student profile,
+                assigned programming problem, C source code,
+                and actual program output for IT 112.
+            </p>
+
+            <a href="#profile" class="btn">Explore My Portfolio</a>
+
+        </div>
+    </section>
+
+    <section id="profile" class="section">
+
+        <h2 class="section-title">Student <span>Profile</span></h2>
+
+        <div class="profile-container">
+
+            <img src="profile.jpg"
+                 alt="Prince Injie C. Roque's Profile Picture"
+                 class="profile-picture">
+
+            <div class="profile-info">
+
+                <h3>Personal Information</h3>
+
+                <p><strong>Full Name:</strong>
+                    Prince Injie C. Roque</p>
+
+                <p><strong>Student ID:</strong>
+                    2026306714</p>
+
+                <p><strong>Section:</strong>
+                    BSIT 1B</p>
+
+                <p><strong>Course:</strong>
+                    Bachelor of Science in Information Technology</p>
+
+                <p><strong>Subject:</strong>
+                    IT 112 – Computer Programming 1</p>
+
+            </div>
+
+        </div>
+    </section>
+
+    <section id="problem" class="section">
+
+        <h2 class="section-title">Assigned <span>Situation Problem</span></h2>
+
+        <div class="content-card">
+
+            <h3>Scholarship Applicant Grade Analyzer</h3>
+
+            <p>
+                A scholarship committee evaluates the grades of
+                10 scholarship applicants. Create a C program that
+                accepts the grades of the 10 applicants and analyzes
+                their results.
+
+                The program must calculate the total and average
+                grades, determine the highest and lowest grades,
+                and count how many applicants obtained a grade
+                of 90 or above.
+
+                It must also display whether there are qualified
+                applicants based on the results.
+            </p>
+
+        </div>
+
+    </section>
+
+    <section id="source-code" class="section">
+
+        <h2 class="section-title">C Source <span>Code</span></h2>
+
+        <div class="code-container">
+
+            <div class="code-header">
+                <span>roque.c</span>
+                <span>C Programming</span>
+            </div>
+
+            <pre><code>
+#include &lt;stdio.h&gt;
+
+int main() {
+    float grades[10];
+    float total = 0, average;
+    float highest, lowest;
+    int count = 0;
+    int i;
+
+    printf("Enter grades of 10 scholarship applicants:\n");
+
+    for (i = 0; i &lt; 10; i++) {
+        printf("Applicant %d: ", i + 1);
+        scanf("%f", &amp;grades[i]);
+        total = total + grades[i];
+    }
+
+    average = total / 10;
+
+    highest = grades[0];
+    lowest = grades[0];
+
+    for (i = 0; i &lt; 10; i++) {
+        if (grades[i] &gt; highest) {
+            highest = grades[i];
+        }
+
+        if (grades[i] &lt; lowest) {
+            lowest = grades[i];
+        }
+
+        if (grades[i] &gt;= 90) {
+            count++;
+        } else {
+
+        }
+    }
+
+    printf("\n--- RESULTS ---\n");
+    printf("Grades entered: ");
+
+    for (i = 0; i &lt; 10; i++) {
+        printf("%.2f ", grades[i]);
+    }
+
+    printf("\nTotal: %.2f", total);
+    printf("\nAverage: %.2f", average);
+    printf("\nHighest: %.2f", highest);
+    printf("\nLowest: %.2f", lowest);
+    printf("\nNumber of applicants with 90 or above: %d", count);
+
+    if (count &gt; 0) {
+        printf("\nThere are qualified applicants.");
+    } else {
+        printf("\nNo applicant qualified.");
+    }
+
+    return 0;
+}
+</code></pre>
+
+        </div>
+
+    </section>
+
+    <section id="output" class="section">
+
+        <h2 class="section-title">Program <span>Output</span></h2>
+
+        <div class="content-card">
+
+            <h3>Actual Program Execution</h3>
+
+            <p>
+                This is the actual output of my Scholarship Applicant
+                Grade Analyzer after running the C program.
+
+                It displays the grades entered by the 10 applicants,
+                total, average, highest grade, lowest grade,
+                and the number of applicants who obtained
+                a grade of 90 or above.
+            </p>
+
+            <img src="output.png"
+                 alt="Scholarship Applicant Grade Analyzer Program Output"
+                 class="output-image">
+
+        </div>
+
+    </section>
+
+    <footer>
+
+        <h3>Prince Injie C. Roque</h3>
+
+        <p>IT 112 - Computer Programming 1 | BSIT 1B</p>
+
+        <p>2026 Personal Programming Portfolio</p>
+
+    </footer>
+
+</body>
+</html>
