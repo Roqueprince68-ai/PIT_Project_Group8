@@ -1,0 +1,293 @@
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f5efe6;
+    color: #49382d;
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+
+header {
+    background: #dfcdb8;
+    padding: 20px 10%;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 34px;
+    color: #49382d;
+}
+
+.logo span {
+    color: #9b7353;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: #49382d;
+    text-decoration: none;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #a67c59;
+}
+
+.home {
+    padding: 130px 10%;
+    background: #e9dccb;
+}
+
+.welcome {
+    color: #9b7353;
+    font-size: 18px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.home h1 {
+    font-size: 60px;
+    margin: 10px 0;
+}
+
+.home h1 span {
+    color: #9b7353;
+}
+
+.home h2 {
+    color: #8c7766;
+    font-size: 27px;
+    margin-bottom: 20px;
+}
+
+.home p {
+    color: #705d4d;
+    max-width: 700px;
+    font-size: 20px;
+}
+
+.btn {
+    display: inline-block;
+    background: #9b7353;
+    color: white;
+    padding: 14px 28px;
+    margin-top: 25px;
+    text-decoration: none;
+    border-radius: 6px;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #79583e;
+}
+
+
+.section {
+    padding: 75px 10%;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 40px;
+    margin-bottom: 35px;
+}
+
+.section-title span {
+    color: #9b7353;
+}
+
+.profile-container {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    background: #fffaf4;
+    padding: 35px;
+    border-radius: 12px;
+    border: 1px solid #e2d2bf;
+}
+
+.profile-picture {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #c5a486;
+}
+
+.profile-info h3 {
+    color: #9b7353;
+    font-size: 27px;
+    margin-bottom: 15px;
+}
+
+.profile-info p {
+    font-size: 19px;
+    color: #705d4d;
+    margin: 8px 0;
+}
+
+.content-card {
+    background: #fffaf4;
+    padding: 35px;
+    border-radius: 12px;
+    border: 1px solid #e2d2bf;
+}
+
+.content-card h3 {
+    color: #9b7353;
+    font-size: 27px;
+    margin-bottom: 15px;
+}
+
+.content-card p {
+    color: #705d4d;
+    font-size: 19px;
+    line-height: 1.9;
+}
+
+/* SOURCE CODE */
+.code-container {
+    background: #fffaf4;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid #e2d2bf;
+}
+
+.code-header {
+    background: #dfcdb8;
+    padding: 16px 22px;
+    display: flex;
+    justify-content: space-between;
+    color: #79583e;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+pre {
+    padding: 25px;
+    overflow-x: auto;
+}
+
+pre code {
+    color: #594638;
+    font-family: Consolas, monospace;
+    font-size: 17px;
+    line-height: 1.9;
+}
+
+/* PROGRAM OUTPUT */
+.output-image {
+    display: block;
+    width: 100%;
+    max-width: 750px;
+    height: auto;
+    margin: 30px auto 0;
+    border-radius: 10px;
+    border: 3px solid #dfcdb8;
+}
+
+/* FOOTER */
+footer {
+    background: #dfcdb8;
+    text-align: center;
+    padding: 35px 15px;
+    margin-top: 40px;
+}
+
+footer h3 {
+    color: #9b7353;
+    font-size: 23px;
+}
+
+footer p {
+    color: #796755;
+    font-size: 16px;
+    margin-top: 5px;
+}
+
+
+@media (max-width: 768px) {
+
+    header {
+        padding: 18px 5%;
+    }
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .home {
+        padding: 80px 6%;
+    }
+
+    .home h1 {
+        font-size: 40px;
+    }
+
+    .home h2 {
+        font-size: 21px;
+    }
+
+    .home p {
+        font-size: 17px;
+    }
+
+    .section {
+        padding: 45px 5%;
+    }
+
+    .section-title {
+        font-size: 30px;
+    }
+
+    .profile-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .profile-picture {
+        width: 150px;
+        height: 150px;
+    }
+
+    .profile-info p,
+    .content-card p {
+        font-size: 17px;
+    }
+
+    .code-header {
+        font-size: 15px;
+    }
+
+    pre code {
+        font-size: 14px;
+    }
+}

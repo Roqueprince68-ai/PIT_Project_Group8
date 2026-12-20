@@ -1,0 +1,224 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anthonette Yv P. Micabanes | IT 112 Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">SO<span>.</span></h2>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#profile">Profile</a></li>
+                <li><a href="#problem">Problem</a></li>
+                <li><a href="#source-code">Source Code</a></li>
+                <li><a href="#output">Output</a></li>
+            </ul>
+        </nav>
+    </header>
+
+   
+    <section id="home" class="home">
+        <div class="home-content">
+
+            <p class="welcome">WELCOME TO MY PORTFOLIO</p>
+
+            <h1>Hi, I'm <span>Anthonette</span></h1>
+
+            <h2>BSIT Student | Future IT Professional</h2>
+
+            <p>
+                Welcome to my individual programming portfolio.
+                This website showcases my student profile,
+                assigned programming problem, C source code,
+                and actual program output for IT 112.
+            </p>
+
+            <a href="#profile" class="btn">Explore My Portfolio</a>
+
+        </div>
+    </section>
+
+
+    <section id="profile" class="section">
+
+        <h2 class="section-title">Student <span>Profile</span></h2>
+
+        <div class="profile-container">
+
+           <img src="profile.jpg"
+                alt="Anthonette's Profile Picture"
+                class="profile-picture">
+
+            <div class="profile-info">
+
+                <h3>Personal Information</h3>
+
+                <p><strong>Full Name:</strong>
+                    Anthonette Yv P. Micabanes</p>
+
+                <p><strong>Student ID:</strong>
+                    2026306846</p>
+
+                <p><strong>Section:</strong>
+                    BSIT 1B</p>
+
+                <p><strong>Course:</strong>
+                    Bachelor of Science in Information Technology</p>
+
+                <p><strong>Subject:</strong>
+                    IT 112 – Computer Programming 1</p>
+
+            </div>
+
+        </div>
+    </section>
+
+    
+    <section id="problem" class="section">
+
+        <h2 class="section-title">Assigned <span>Situation Problem</span></h2>
+
+        <div class="content-card">
+
+            <h3>Hospital Patient Temperature Analyzer</h3>
+
+            <p>
+                A hospital records the temperatures of 10 patients.
+                Create a program that analyzes the temperatures
+                and counts how many patients have a temperature
+                of 37.5°C or above.
+            </p>
+
+        </div>
+
+    </section>
+
+    
+    <section id="source-code" class="section">
+
+        <h2 class="section-title">C Source <span>Code</span></h2>
+
+        <div class="code-container">
+
+            <div class="code-header">
+                <span>temperature_analysis.c</span>
+                <span>C Programming</span>
+            </div>
+
+            <pre><code>
+#include &lt;stdio.h&gt;
+
+int main() {
+
+    float temperature[10];
+    float total = 0, average;
+    float highest, lowest;
+    int count = 0;
+
+    // Input temperatures of 10 patients
+    for (int i = 0; i &lt; 10; i++) {
+        printf("Enter temperature of Patient %d: ", i + 1);
+        scanf("%f", &amp;temperature[i]);
+    }
+
+    
+    highest = temperature[0];
+    lowest = temperature[0];
+
+  
+    for (int i = 0; i &lt; 10; i++) {
+
+        total = total + temperature[i];
+
+        if (temperature[i] &gt; highest) {
+            highest = temperature[i];
+        }
+
+        if (temperature[i] &lt; lowest) {
+            lowest = temperature[i];
+        }
+
+        if (temperature[i] &gt;= 37.5) {
+            count++;
+        }
+    }
+
+    average = total / 10;
+
+    printf("\n===== PATIENT TEMPERATURE REPORT =====\n");
+
+    printf("\nRecorded Temperatures:\n");
+
+    for (int i = 0; i &lt; 10; i++) {
+
+        printf("Patient %d: %.1f C - ", i + 1, temperature[i]);
+
+        if (temperature[i] &gt;= 37.5) {
+            printf("37.5 C or above\n");
+        } else {
+            printf("Below 37.5 C\n");
+        }
+    }
+
+   
+    printf("\n===== SUMMARY =====\n");
+
+    printf("Total Temperature: %.1f C\n", total);
+    printf("Average Temperature: %.2f C\n", average);
+    printf("Highest Temperature: %.1f C\n", highest);
+    printf("Lowest Temperature: %.1f C\n", lowest);
+    printf("Patients with 37.5 C or above: %d\n", count);
+
+    return 0;
+}
+</code></pre>
+
+        </div>
+
+    </section>
+
+    <!-- Output Section -->
+    <section id="output" class="section">
+
+        <h2 class="section-title">Program <span>Output</span></h2>
+
+        <div class="content-card">
+
+            <h3>Actual Program Execution</h3>
+
+            <p>
+                This is the actual output of my Hospital Patient
+                Temperature Analyzer after running the C program.
+                It displays the recorded temperatures, total,
+                average, highest, lowest, and the number of
+                patients with a temperature of 37.5°C or above.
+            </p>
+
+           <img src="output.png"
+                alt="Hospital Temperature Program Output"
+                class="output-image">
+
+        </div>
+
+    </section>
+
+   
+    <footer>
+        <h3>Anthonette Yv P. Micabanes</h3>
+
+        <p>IT 112 - Computer Programming 1 | BSIT 1B</p>
+
+        <p>2026 Personal Programming Portfolio</p>
+    </footer>
+
+</body>
+</html>
