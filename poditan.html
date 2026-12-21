@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="podiotan.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="box">
+        <img src="podiotan/Podiotan's_Individual_Pic.jpg" alt="Saligan's Picture" width="300">
+        <h1>Basic information</h1>
+        <h2> Name: Tresha Nicole T. Podiotan</h2>
+        <h2>School ID: 2026306861</h2>    
+        <h2>Course/Section: BSIT-1B</h2>
+        <h2>About My Self: I Like BL and I know a few matial arts.^^</h2>
+        <h3> Assinged Programming Problem: </h3>
+        <h>A telecommunications company records the data usage of 10 customers. Create a program that analyzes the usage and counts how many customers consumed 10 GB or above.^^</h>
+        <section class="code">
+        <h>C Source Code: </h>
+        <pre><code>
+        #include &lt;stdio.h&gt;
+
+int main() {
+    int i;
+    int count = 0;
+    float gb;
+
+    for (i = 1; i &lt;= 10; i++) {
+        printf("Enter data usage in GB: ");
+        scanf("%f", &gb);
+
+        if (gb >= 10) {
+            count = count + 1;
+        }
+    }
+
+    printf("Customers who used 10 GB or above: %d\n", count);
+
+    return 0;
+}
+    </code></pre>
+        <section>
+        <img src="podiotan/Podiotan's,SS.png" alt="Saligan's Code Screenshot" width="300">
+        <p>THANK YOU!!</p>
+        <button onclick="window.open('index.html')">Back</button>
+        
+    </div>
+</body>
+</html>
