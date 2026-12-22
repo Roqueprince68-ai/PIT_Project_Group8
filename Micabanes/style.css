@@ -290,4 +290,23 @@ footer p {
     pre code {
         font-size: 14px;
     }
-}
+
+    .back-home {
+    display: inline-block;
+    margin: 25px 40px;
+    padding: 12px 22px;
+    color: #ffffff;
+    text-decoration: none;
+    border: 1px solid #a78bfa;
+    border-radius: 8px;
+    font-size: 13px;
+    letter-spacing: 1px;
+    transition: 0.3s;
+    }
+
+    .back-home:hover {
+    background: #a78bfa;
+    color: #0b1020;
+    transform: translateY(-3px);
+    }
+};
